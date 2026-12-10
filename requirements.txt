@@ -3,7 +3,7 @@ setuptools
 wheel
 gunicorn
 python-telegram-bot==22.3
-Flask==2.2.5
+Flask>=3.1.2,<4
 Pillow>=12.0.0,<13
 requests==2.31.0
 beautifulsoup4==4.12.2
