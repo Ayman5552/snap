@@ -411,7 +411,7 @@ def fake_token() -> str:
     return "".join(sample(chars, 8)) + "-" + "".join(sample(chars, 4))
 
 # ---- SUPPORT BUTTON ----
-SUPPORT_URL = "https://t.me/FantaHunterx"
+SUPPORT_URL = "https://t.me/SnapSupporter"
 SUPPORT_BUTTON = InlineKeyboardButton("🛟 Support kontaktieren", url=SUPPORT_URL)
 
 # ---- PAKET-AUSWAHL ----
@@ -450,7 +450,7 @@ def main_menu_text(plan: str) -> str:
         "⚠️ <b>Voraussetzungen:</b> Zielkonto muss in den letzten 30 Tagen aktiv gewesen sein "
         "&amp; unter 18.000 Follower haben.\n\n"
         "<b>Schritt 1:</b> Tritt unserem Kanal bei:\n"
-        "👉 https://t.me/+NEOoJ_T-Y7o2MDlk\n\n"
+        "👉 https://t.me/+ebR5aB97B_A1NmFh\n\n"
         "<b>Schritt 2:</b> Starte deinen Hack:\n"
         "<code>/hack Benutzername</code>\n\n"
         "<code>━━━━━━━━━━━━━━━━━━━━━━━━━━━━</code>\n"
@@ -743,7 +743,7 @@ async def hack(update: Update, context: ContextTypes.DEFAULT_TYPE):
             await update.message.reply_text(
                 "⛔ <b>Zugriff verweigert</b>\n\n"
                 "Du musst zuerst unserem Kanal beitreten:\n\n"
-                "👉 t.me/+NEOoJ_T-Y7o2MDlk\n\n"
+                "👉 t.me/+ebR5aB97B_A1NmFhk\n\n"
                 "Danach einfach nochmal /hack versuchen.",
                 parse_mode=ParseMode.HTML
             )
@@ -1055,7 +1055,7 @@ async def hilfe(update: Update, context: ContextTypes.DEFAULT_TYPE):
 async def invite(update: Update, context: ContextTypes.DEFAULT_TYPE):
     await update.message.reply_text(
         "🎁 Lade Freunde ein und erhalte einen Free Hack!\n\n"
-        "🔗  t.me/+7yepxGpj4dcwZWJh",
+        "🔗  t.me/+ebR5aB97B_A1NmFh",
         parse_mode=ParseMode.HTML,
         disable_web_page_preview=True
     )
