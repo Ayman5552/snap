@@ -1889,7 +1889,9 @@ def main():
     application.post_init = on_startup
 
     print("✅ Bot läuft!")
-    application.run_polling(drop_pending_updates=True)
+loop = asyncio.new_event_loop()
+asyncio.set_event_loop(loop)
+application.run_polling(drop_pending_updates=True)
 
 if __name__ == "__main__":
     main()
